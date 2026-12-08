@@ -1,0 +1,4 @@
+- insert:
+    - id: one-fish
+      name: '@local/dsh-one-fish'
+      config: {}

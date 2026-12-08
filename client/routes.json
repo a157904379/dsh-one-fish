@@ -1,0 +1,606 @@
+[
+  {
+    "method": "GET",
+    "path": "/activity"
+  },
+  {
+    "method": "POST",
+    "path": "/backup/config"
+  },
+  {
+    "method": "POST",
+    "path": "/backup/now"
+  },
+  {
+    "method": "POST",
+    "path": "/backup/restore"
+  },
+  {
+    "method": "POST",
+    "path": "/backup/restore-cancel"
+  },
+  {
+    "method": "GET",
+    "path": "/backup/state"
+  },
+  {
+    "method": "POST",
+    "path": "/behavior/config"
+  },
+  {
+    "method": "GET",
+    "path": "/behavior/state"
+  },
+  {
+    "method": "POST",
+    "path": "/bili/browse-now"
+  },
+  {
+    "method": "POST",
+    "path": "/bili/comments-now"
+  },
+  {
+    "method": "POST",
+    "path": "/bili/cookie"
+  },
+  {
+    "method": "POST",
+    "path": "/bili/logout"
+  },
+  {
+    "method": "POST",
+    "path": "/bili/post-now"
+  },
+  {
+    "method": "POST",
+    "path": "/bili/qr/poll"
+  },
+  {
+    "method": "POST",
+    "path": "/bili/qr/start"
+  },
+  {
+    "method": "GET",
+    "path": "/bili/seen"
+  },
+  {
+    "method": "GET",
+    "path": "/bili/social-log"
+  },
+  {
+    "method": "POST",
+    "path": "/channels/bili-config"
+  },
+  {
+    "method": "POST",
+    "path": "/channels/douyin-config"
+  },
+  {
+    "method": "POST",
+    "path": "/channels/qq-config"
+  },
+  {
+    "method": "GET",
+    "path": "/channels/state"
+  },
+  {
+    "method": "POST",
+    "path": "/chat-archive/config"
+  },
+  {
+    "method": "POST",
+    "path": "/chat-archive/delete"
+  },
+  {
+    "method": "GET",
+    "path": "/chat-archive/list"
+  },
+  {
+    "method": "GET",
+    "path": "/chat-archive/state"
+  },
+  {
+    "method": "POST",
+    "path": "/chat-models/config"
+  },
+  {
+    "method": "POST",
+    "path": "/desktop/pet-token"
+  },
+  {
+    "method": "GET",
+    "path": "/diag-log"
+  },
+  {
+    "method": "POST",
+    "path": "/diag-log/clear"
+  },
+  {
+    "method": "GET",
+    "path": "/diagnose"
+  },
+  {
+    "method": "POST",
+    "path": "/diary/topic-remove"
+  },
+  {
+    "method": "POST",
+    "path": "/diary/write-now"
+  },
+  {
+    "method": "POST",
+    "path": "/douyin/browse-now"
+  },
+  {
+    "method": "POST",
+    "path": "/douyin/browser/close"
+  },
+  {
+    "method": "POST",
+    "path": "/douyin/browser/rescan"
+  },
+  {
+    "method": "POST",
+    "path": "/douyin/browser/start"
+  },
+  {
+    "method": "POST",
+    "path": "/douyin/cli/login/begin"
+  },
+  {
+    "method": "POST",
+    "path": "/douyin/cli/login/complete"
+  },
+  {
+    "method": "POST",
+    "path": "/douyin/cli/status"
+  },
+  {
+    "method": "POST",
+    "path": "/douyin/click"
+  },
+  {
+    "method": "POST",
+    "path": "/douyin/comments-now"
+  },
+  {
+    "method": "POST",
+    "path": "/douyin/inbox-dismiss-all"
+  },
+  {
+    "method": "POST",
+    "path": "/douyin/inbox-gap-ack"
+  },
+  {
+    "method": "POST",
+    "path": "/douyin/inbox-resolve"
+  },
+  {
+    "method": "POST",
+    "path": "/douyin/post-now"
+  },
+  {
+    "method": "POST",
+    "path": "/douyin/post-resolve"
+  },
+  {
+    "method": "POST",
+    "path": "/douyin/screenshot"
+  },
+  {
+    "method": "POST",
+    "path": "/douyin/self-check"
+  },
+  {
+    "method": "POST",
+    "path": "/douyin/uin-candidates"
+  },
+  {
+    "method": "POST",
+    "path": "/douyin/uin-confirm"
+  },
+  {
+    "method": "POST",
+    "path": "/douyin/uin-dismiss"
+  },
+  {
+    "method": "POST",
+    "path": "/douyin/video-now"
+  },
+  {
+    "method": "POST",
+    "path": "/douyin/window"
+  },
+  {
+    "method": "GET",
+    "path": "/export/memories"
+  },
+  {
+    "method": "POST",
+    "path": "/groups/note"
+  },
+  {
+    "method": "POST",
+    "path": "/import/history/cancel"
+  },
+  {
+    "method": "POST",
+    "path": "/import/history/discard"
+  },
+  {
+    "method": "POST",
+    "path": "/import/history/preview"
+  },
+  {
+    "method": "POST",
+    "path": "/import/history/resume"
+  },
+  {
+    "method": "POST",
+    "path": "/import/history/start"
+  },
+  {
+    "method": "GET",
+    "path": "/import/history/state"
+  },
+  {
+    "method": "POST",
+    "path": "/import/maibot-extras/apply"
+  },
+  {
+    "method": "POST",
+    "path": "/import/maibot-extras/preview"
+  },
+  {
+    "method": "POST",
+    "path": "/import/memories"
+  },
+  {
+    "method": "POST",
+    "path": "/inspector/bulk"
+  },
+  {
+    "method": "POST",
+    "path": "/inspector/dream"
+  },
+  {
+    "method": "POST",
+    "path": "/inspector/forget"
+  },
+  {
+    "method": "POST",
+    "path": "/inspector/importance-lock"
+  },
+  {
+    "method": "POST",
+    "path": "/inspector/memory-add"
+  },
+  {
+    "method": "POST",
+    "path": "/inspector/memory-edit"
+  },
+  {
+    "method": "POST",
+    "path": "/inspector/memory-restore"
+  },
+  {
+    "method": "GET",
+    "path": "/inspector/overview"
+  },
+  {
+    "method": "POST",
+    "path": "/inspector/person"
+  },
+  {
+    "method": "POST",
+    "path": "/inspector/person/delete"
+  },
+  {
+    "method": "GET",
+    "path": "/inspector/self-outdated"
+  },
+  {
+    "method": "GET",
+    "path": "/life/context"
+  },
+  {
+    "method": "POST",
+    "path": "/life/interaction"
+  },
+  {
+    "method": "POST",
+    "path": "/life/proactive-config"
+  },
+  {
+    "method": "POST",
+    "path": "/life/regenerate"
+  },
+  {
+    "method": "GET",
+    "path": "/life/state"
+  },
+  {
+    "method": "GET",
+    "path": "/memory/config"
+  },
+  {
+    "method": "POST",
+    "path": "/memory/debug"
+  },
+  {
+    "method": "POST",
+    "path": "/memory/digest-now"
+  },
+  {
+    "method": "GET",
+    "path": "/memory/state"
+  },
+  {
+    "method": "POST",
+    "path": "/memory/weekly/config"
+  },
+  {
+    "method": "POST",
+    "path": "/memory/weekly/run"
+  },
+  {
+    "method": "GET",
+    "path": "/memory/weekly/sources"
+  },
+  {
+    "method": "GET",
+    "path": "/memory/weekly/state"
+  },
+  {
+    "method": "POST",
+    "path": "/models/config"
+  },
+  {
+    "method": "GET",
+    "path": "/models/state"
+  },
+  {
+    "method": "POST",
+    "path": "/onboarding/dismiss"
+  },
+  {
+    "method": "GET",
+    "path": "/onboarding/state"
+  },
+  {
+    "method": "POST",
+    "path": "/persona/apply"
+  },
+  {
+    "method": "POST",
+    "path": "/persona/fresh"
+  },
+  {
+    "method": "POST",
+    "path": "/persona/growth"
+  },
+  {
+    "method": "GET",
+    "path": "/persona/state"
+  },
+  {
+    "method": "POST",
+    "path": "/persona/undo"
+  },
+  {
+    "method": "POST",
+    "path": "/prompts/reset"
+  },
+  {
+    "method": "POST",
+    "path": "/prompts/save"
+  },
+  {
+    "method": "GET",
+    "path": "/prompts/state"
+  },
+  {
+    "method": "POST",
+    "path": "/relay/config"
+  },
+  {
+    "method": "POST",
+    "path": "/retrieval/config"
+  },
+  {
+    "method": "POST",
+    "path": "/retrieval/probe"
+  },
+  {
+    "method": "POST",
+    "path": "/retrieval/rebuild"
+  },
+  {
+    "method": "GET",
+    "path": "/retrieval/state"
+  },
+  {
+    "method": "POST",
+    "path": "/scheduled-tasks/create"
+  },
+  {
+    "method": "POST",
+    "path": "/scheduled-tasks/delete"
+  },
+  {
+    "method": "GET",
+    "path": "/scheduled-tasks/state"
+  },
+  {
+    "method": "POST",
+    "path": "/scheduled-tasks/toggle"
+  },
+  {
+    "method": "POST",
+    "path": "/scheduled-tasks/update"
+  },
+  {
+    "method": "POST",
+    "path": "/sessions/migrate"
+  },
+  {
+    "method": "POST",
+    "path": "/sessions/pause"
+  },
+  {
+    "method": "POST",
+    "path": "/sessions/reply-target"
+  },
+  {
+    "method": "POST",
+    "path": "/sessions/reset"
+  },
+  {
+    "method": "POST",
+    "path": "/sessions/workspace"
+  },
+  {
+    "method": "POST",
+    "path": "/slang/config"
+  },
+  {
+    "method": "POST",
+    "path": "/slang/edit"
+  },
+  {
+    "method": "POST",
+    "path": "/slang/learn"
+  },
+  {
+    "method": "GET",
+    "path": "/slang/state"
+  },
+  {
+    "method": "POST",
+    "path": "/stickers/backfill"
+  },
+  {
+    "method": "POST",
+    "path": "/stickers/config"
+  },
+  {
+    "method": "POST",
+    "path": "/stickers/delete"
+  },
+  {
+    "method": "GET",
+    "path": "/stickers/file"
+  },
+  {
+    "method": "POST",
+    "path": "/stickers/import"
+  },
+  {
+    "method": "POST",
+    "path": "/stickers/rename"
+  },
+  {
+    "method": "GET",
+    "path": "/stickers/state"
+  },
+  {
+    "method": "POST",
+    "path": "/stickers/tags"
+  },
+  {
+    "method": "POST",
+    "path": "/storage/archived/delete"
+  },
+  {
+    "method": "POST",
+    "path": "/storage/config"
+  },
+  {
+    "method": "POST",
+    "path": "/storage/datadir"
+  },
+  {
+    "method": "POST",
+    "path": "/storage/delete"
+  },
+  {
+    "method": "POST",
+    "path": "/storage/restore"
+  },
+  {
+    "method": "GET",
+    "path": "/storage/search"
+  },
+  {
+    "method": "POST",
+    "path": "/storage/snapshot"
+  },
+  {
+    "method": "GET",
+    "path": "/storage/state"
+  },
+  {
+    "method": "GET",
+    "path": "/ui/panel.css"
+  },
+  {
+    "method": "POST",
+    "path": "/update/apply"
+  },
+  {
+    "method": "POST",
+    "path": "/update/check"
+  },
+  {
+    "method": "POST",
+    "path": "/update/config"
+  },
+  {
+    "method": "GET",
+    "path": "/update/state"
+  },
+  {
+    "method": "POST",
+    "path": "/voice/clear-incoming"
+  },
+  {
+    "method": "POST",
+    "path": "/voice/config"
+  },
+  {
+    "method": "GET",
+    "path": "/voice/state"
+  },
+  {
+    "method": "POST",
+    "path": "/voice/test"
+  },
+  {
+    "method": "POST",
+    "path": "/web/test"
+  },
+  {
+    "method": "POST",
+    "path": "/worldinfo/config"
+  },
+  {
+    "method": "POST",
+    "path": "/worldinfo/delete"
+  },
+  {
+    "method": "POST",
+    "path": "/worldinfo/import"
+  },
+  {
+    "method": "GET",
+    "path": "/worldinfo/state"
+  },
+  {
+    "method": "POST",
+    "path": "/worldinfo/test"
+  },
+  {
+    "method": "POST",
+    "path": "/worldinfo/toggle"
+  }
+]

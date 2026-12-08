@@ -1,0 +1,937 @@
+{
+  "apiPrefix": "/api/one-fish/social",
+  "controlService": "oneFishSocial",
+  "actions": {
+    "status": {},
+    "capabilities": {},
+    "config.get": {},
+    "config.patch": {
+      "patch": "object; network/home/dataDir changes excluded"
+    },
+    "online.set": {
+      "enabled": "boolean"
+    },
+    "request": {
+      "method": "GET|POST|PUT|DELETE",
+      "path": "relative endpoint",
+      "body": "endpoint payload"
+    },
+    "background.set": {
+      "enabled": "boolean; requires explicit online state"
+    }
+  },
+  "endpoints": [
+    {
+      "path": "/activity",
+      "method": "GET",
+      "source": "routes-soul.js",
+      "line": 381
+    },
+    {
+      "path": "/backup/config",
+      "method": "POST",
+      "source": "routes-soul.js",
+      "line": 426
+    },
+    {
+      "path": "/backup/now",
+      "method": "POST",
+      "source": "routes-soul.js",
+      "line": 407
+    },
+    {
+      "path": "/backup/restore",
+      "method": "POST",
+      "source": "routes-soul.js",
+      "line": 413
+    },
+    {
+      "path": "/backup/restore-cancel",
+      "method": "POST",
+      "source": "routes-soul.js",
+      "line": 420
+    },
+    {
+      "path": "/backup/state",
+      "method": "GET",
+      "source": "routes-soul.js",
+      "line": 403
+    },
+    {
+      "path": "/behavior/config",
+      "method": "POST",
+      "source": "routes-v09.js",
+      "line": 53
+    },
+    {
+      "path": "/behavior/state",
+      "method": "GET",
+      "source": "routes-v09.js",
+      "line": 48
+    },
+    {
+      "path": "/bili/browse-now",
+      "method": "POST",
+      "source": "routes.js",
+      "line": 971
+    },
+    {
+      "path": "/bili/comments-now",
+      "method": "POST",
+      "source": "routes.js",
+      "line": 1005
+    },
+    {
+      "path": "/bili/cookie",
+      "method": "POST",
+      "source": "routes.js",
+      "line": 953
+    },
+    {
+      "path": "/bili/logout",
+      "method": "POST",
+      "source": "routes.js",
+      "line": 963
+    },
+    {
+      "path": "/bili/post-now",
+      "method": "POST",
+      "source": "routes.js",
+      "line": 1009
+    },
+    {
+      "path": "/bili/qr/poll",
+      "method": "POST",
+      "source": "routes.js",
+      "line": 943
+    },
+    {
+      "path": "/bili/qr/start",
+      "method": "POST",
+      "source": "routes.js",
+      "line": 935
+    },
+    {
+      "path": "/bili/seen",
+      "method": "GET",
+      "source": "routes.js",
+      "line": 981
+    },
+    {
+      "path": "/bili/social-log",
+      "method": "GET",
+      "source": "routes.js",
+      "line": 990
+    },
+    {
+      "path": "/channels/bili-config",
+      "method": "POST",
+      "source": "routes.js",
+      "line": 856
+    },
+    {
+      "path": "/channels/douyin-config",
+      "method": "SEE_SOURCE",
+      "source": "routes-douyin.js",
+      "line": 85
+    },
+    {
+      "path": "/channels/qq-config",
+      "method": "POST",
+      "source": "routes.js",
+      "line": 762
+    },
+    {
+      "path": "/channels/state",
+      "method": "GET",
+      "source": "routes.js",
+      "line": 632
+    },
+    {
+      "path": "/chat-archive/config",
+      "method": "POST",
+      "source": "routes-soul.js",
+      "line": 268
+    },
+    {
+      "path": "/chat-archive/delete",
+      "method": "POST",
+      "source": "routes-soul.js",
+      "line": 267
+    },
+    {
+      "path": "/chat-archive/list",
+      "method": "GET",
+      "source": "routes-soul.js",
+      "line": 266
+    },
+    {
+      "path": "/chat-archive/state",
+      "method": "GET",
+      "source": "routes-soul.js",
+      "line": 265
+    },
+    {
+      "path": "/chat-models/config",
+      "method": "POST",
+      "source": "routes-v09.js",
+      "line": 78
+    },
+    {
+      "path": "/desktop/pet-token",
+      "method": "POST",
+      "source": "routes.js",
+      "line": 1114
+    },
+    {
+      "path": "/diag-log",
+      "method": "GET",
+      "source": "routes-soul.js",
+      "line": 371
+    },
+    {
+      "path": "/diag-log/clear",
+      "method": "POST",
+      "source": "routes-soul.js",
+      "line": 375
+    },
+    {
+      "path": "/diagnose",
+      "method": "GET",
+      "source": "routes.js",
+      "line": 681
+    },
+    {
+      "path": "/diary/topic-remove",
+      "method": "POST",
+      "source": "routes-v09.js",
+      "line": 106
+    },
+    {
+      "path": "/diary/write-now",
+      "method": "POST",
+      "source": "routes-v09.js",
+      "line": 119
+    },
+    {
+      "path": "/douyin/browse-now",
+      "method": "SEE_SOURCE",
+      "source": "routes-douyin.js",
+      "line": 277
+    },
+    {
+      "path": "/douyin/browser/close",
+      "method": "SEE_SOURCE",
+      "source": "routes-douyin.js",
+      "line": 239
+    },
+    {
+      "path": "/douyin/browser/rescan",
+      "method": "SEE_SOURCE",
+      "source": "routes-douyin.js",
+      "line": 251
+    },
+    {
+      "path": "/douyin/browser/start",
+      "method": "SEE_SOURCE",
+      "source": "routes-douyin.js",
+      "line": 232
+    },
+    {
+      "path": "/douyin/cli/login/begin",
+      "method": "SEE_SOURCE",
+      "source": "routes-douyin.js",
+      "line": 352
+    },
+    {
+      "path": "/douyin/cli/login/complete",
+      "method": "SEE_SOURCE",
+      "source": "routes-douyin.js",
+      "line": 357
+    },
+    {
+      "path": "/douyin/cli/status",
+      "method": "SEE_SOURCE",
+      "source": "routes-douyin.js",
+      "line": 346
+    },
+    {
+      "path": "/douyin/click",
+      "method": "SEE_SOURCE",
+      "source": "routes-douyin.js",
+      "line": 265
+    },
+    {
+      "path": "/douyin/comments-now",
+      "method": "POST",
+      "source": "routes-douyin.js",
+      "line": 331
+    },
+    {
+      "path": "/douyin/inbox-dismiss-all",
+      "method": "SEE_SOURCE",
+      "source": "routes-douyin.js",
+      "line": 294
+    },
+    {
+      "path": "/douyin/inbox-gap-ack",
+      "method": "SEE_SOURCE",
+      "source": "routes-douyin.js",
+      "line": 285
+    },
+    {
+      "path": "/douyin/inbox-resolve",
+      "method": "SEE_SOURCE",
+      "source": "routes-douyin.js",
+      "line": 299
+    },
+    {
+      "path": "/douyin/post-now",
+      "method": "POST",
+      "source": "routes-douyin.js",
+      "line": 334
+    },
+    {
+      "path": "/douyin/post-resolve",
+      "method": "POST",
+      "source": "routes-douyin.js",
+      "line": 307
+    },
+    {
+      "path": "/douyin/screenshot",
+      "method": "SEE_SOURCE",
+      "source": "routes-douyin.js",
+      "line": 256
+    },
+    {
+      "path": "/douyin/self-check",
+      "method": "SEE_SOURCE",
+      "source": "routes-douyin.js",
+      "line": 272
+    },
+    {
+      "path": "/douyin/uin-candidates",
+      "method": "SEE_SOURCE",
+      "source": "routes-douyin.js",
+      "line": 218
+    },
+    {
+      "path": "/douyin/uin-confirm",
+      "method": "SEE_SOURCE",
+      "source": "routes-douyin.js",
+      "line": 222
+    },
+    {
+      "path": "/douyin/uin-dismiss",
+      "method": "SEE_SOURCE",
+      "source": "routes-douyin.js",
+      "line": 227
+    },
+    {
+      "path": "/douyin/video-now",
+      "method": "SEE_SOURCE",
+      "source": "routes-douyin.js",
+      "line": 313
+    },
+    {
+      "path": "/douyin/window",
+      "method": "SEE_SOURCE",
+      "source": "routes-douyin.js",
+      "line": 245
+    },
+    {
+      "path": "/export/memories",
+      "method": "GET",
+      "source": "routes-soul.js",
+      "line": 434
+    },
+    {
+      "path": "/groups/note",
+      "method": "POST",
+      "source": "routes-v09.js",
+      "line": 68
+    },
+    {
+      "path": "/import/history/cancel",
+      "method": "POST",
+      "source": "routes-soul.js",
+      "line": 484
+    },
+    {
+      "path": "/import/history/discard",
+      "method": "POST",
+      "source": "routes-soul.js",
+      "line": 478
+    },
+    {
+      "path": "/import/history/preview",
+      "method": "POST",
+      "source": "routes-soul.js",
+      "line": 451
+    },
+    {
+      "path": "/import/history/resume",
+      "method": "POST",
+      "source": "routes-soul.js",
+      "line": 471
+    },
+    {
+      "path": "/import/history/start",
+      "method": "POST",
+      "source": "routes-soul.js",
+      "line": 457
+    },
+    {
+      "path": "/import/history/state",
+      "method": "GET",
+      "source": "routes-soul.js",
+      "line": 467
+    },
+    {
+      "path": "/import/maibot-extras/apply",
+      "method": "POST",
+      "source": "routes-v07.js",
+      "line": 474
+    },
+    {
+      "path": "/import/maibot-extras/preview",
+      "method": "POST",
+      "source": "routes-v07.js",
+      "line": 468
+    },
+    {
+      "path": "/import/memories",
+      "method": "POST",
+      "source": "routes.js",
+      "line": 623
+    },
+    {
+      "path": "/inspector/bulk",
+      "method": "POST",
+      "source": "routes-soul.js",
+      "line": 348
+    },
+    {
+      "path": "/inspector/dream",
+      "method": "POST",
+      "source": "routes-soul.js",
+      "line": 150
+    },
+    {
+      "path": "/inspector/forget",
+      "method": "POST",
+      "source": "routes.js",
+      "line": 545
+    },
+    {
+      "path": "/inspector/importance-lock",
+      "method": "POST",
+      "source": "routes-soul.js",
+      "line": 279
+    },
+    {
+      "path": "/inspector/memory-add",
+      "method": "POST",
+      "source": "routes-soul.js",
+      "line": 328
+    },
+    {
+      "path": "/inspector/memory-edit",
+      "method": "POST",
+      "source": "routes-soul.js",
+      "line": 287
+    },
+    {
+      "path": "/inspector/memory-restore",
+      "method": "POST",
+      "source": "routes-soul.js",
+      "line": 354
+    },
+    {
+      "path": "/inspector/overview",
+      "method": "GET",
+      "source": "routes.js",
+      "line": 463
+    },
+    {
+      "path": "/inspector/person",
+      "method": "POST",
+      "source": "routes-soul.js",
+      "line": 119
+    },
+    {
+      "path": "/inspector/person/delete",
+      "method": "POST",
+      "source": "routes.js",
+      "line": 587
+    },
+    {
+      "path": "/inspector/self-outdated",
+      "method": "GET",
+      "source": "routes-soul.js",
+      "line": 77
+    },
+    {
+      "path": "/life/context",
+      "method": "GET",
+      "source": "routes.js",
+      "line": 1041
+    },
+    {
+      "path": "/life/interaction",
+      "method": "POST",
+      "source": "routes.js",
+      "line": 1080
+    },
+    {
+      "path": "/life/proactive-config",
+      "method": "POST",
+      "source": "routes.js",
+      "line": 386
+    },
+    {
+      "path": "/life/regenerate",
+      "method": "POST",
+      "source": "routes.js",
+      "line": 374
+    },
+    {
+      "path": "/life/state",
+      "method": "GET",
+      "source": "routes.js",
+      "line": 369
+    },
+    {
+      "path": "/memory/config",
+      "method": "GET",
+      "source": "routes-soul.js",
+      "line": 182
+    },
+    {
+      "path": "/memory/debug",
+      "method": "POST",
+      "source": "routes-v09.js",
+      "line": 96
+    },
+    {
+      "path": "/memory/digest-now",
+      "method": "POST",
+      "source": "routes-soul.js",
+      "line": 196
+    },
+    {
+      "path": "/memory/state",
+      "method": "GET",
+      "source": "routes-soul.js",
+      "line": 181
+    },
+    {
+      "path": "/memory/weekly/config",
+      "method": "POST",
+      "source": "routes-soul.js",
+      "line": 211
+    },
+    {
+      "path": "/memory/weekly/run",
+      "method": "POST",
+      "source": "routes-soul.js",
+      "line": 218
+    },
+    {
+      "path": "/memory/weekly/sources",
+      "method": "GET",
+      "source": "routes-soul.js",
+      "line": 222
+    },
+    {
+      "path": "/memory/weekly/state",
+      "method": "GET",
+      "source": "routes-soul.js",
+      "line": 210
+    },
+    {
+      "path": "/models/config",
+      "method": "POST",
+      "source": "routes-v07.js",
+      "line": 162
+    },
+    {
+      "path": "/models/state",
+      "method": "GET",
+      "source": "routes-v07.js",
+      "line": 131
+    },
+    {
+      "path": "/onboarding/dismiss",
+      "method": "POST",
+      "source": "routes-v07.js",
+      "line": 539
+    },
+    {
+      "path": "/onboarding/state",
+      "method": "GET",
+      "source": "routes-v07.js",
+      "line": 530
+    },
+    {
+      "path": "/persona/apply",
+      "method": "POST",
+      "source": "routes-persona.js",
+      "line": 61
+    },
+    {
+      "path": "/persona/fresh",
+      "method": "POST",
+      "source": "routes-persona.js",
+      "line": 49
+    },
+    {
+      "path": "/persona/growth",
+      "method": "POST",
+      "source": "routes-persona.js",
+      "line": 84
+    },
+    {
+      "path": "/persona/state",
+      "method": "GET",
+      "source": "routes-persona.js",
+      "line": 46
+    },
+    {
+      "path": "/persona/undo",
+      "method": "POST",
+      "source": "routes-persona.js",
+      "line": 101
+    },
+    {
+      "path": "/prompts/reset",
+      "method": "SEE_SOURCE",
+      "source": "routes-prompts.js",
+      "line": 74
+    },
+    {
+      "path": "/prompts/save",
+      "method": "SEE_SOURCE",
+      "source": "routes-prompts.js",
+      "line": 40
+    },
+    {
+      "path": "/prompts/state",
+      "method": "GET",
+      "source": "routes-prompts.js",
+      "line": 20
+    },
+    {
+      "path": "/relay/config",
+      "method": "POST",
+      "source": "routes.js",
+      "line": 441
+    },
+    {
+      "path": "/retrieval/config",
+      "method": "POST",
+      "source": "routes.js",
+      "line": 248
+    },
+    {
+      "path": "/retrieval/probe",
+      "method": "POST",
+      "source": "routes.js",
+      "line": 287
+    },
+    {
+      "path": "/retrieval/rebuild",
+      "method": "POST",
+      "source": "routes.js",
+      "line": 342
+    },
+    {
+      "path": "/retrieval/state",
+      "method": "GET",
+      "source": "routes.js",
+      "line": 213
+    },
+    {
+      "path": "/scheduled-tasks/create",
+      "method": "SEE_SOURCE",
+      "source": "routes-scheduled-tasks.js",
+      "line": 74
+    },
+    {
+      "path": "/scheduled-tasks/delete",
+      "method": "SEE_SOURCE",
+      "source": "routes-scheduled-tasks.js",
+      "line": 110
+    },
+    {
+      "path": "/scheduled-tasks/state",
+      "method": "GET",
+      "source": "routes-scheduled-tasks.js",
+      "line": 67
+    },
+    {
+      "path": "/scheduled-tasks/toggle",
+      "method": "SEE_SOURCE",
+      "source": "routes-scheduled-tasks.js",
+      "line": 102
+    },
+    {
+      "path": "/scheduled-tasks/update",
+      "method": "SEE_SOURCE",
+      "source": "routes-scheduled-tasks.js",
+      "line": 85
+    },
+    {
+      "path": "/sessions/migrate",
+      "method": "POST",
+      "source": "routes.js",
+      "line": 838
+    },
+    {
+      "path": "/sessions/pause",
+      "method": "POST",
+      "source": "routes-soul.js",
+      "line": 391
+    },
+    {
+      "path": "/sessions/reply-target",
+      "method": "POST",
+      "source": "routes.js",
+      "line": 828
+    },
+    {
+      "path": "/sessions/reset",
+      "method": "POST",
+      "source": "routes.js",
+      "line": 845
+    },
+    {
+      "path": "/sessions/workspace",
+      "method": "POST",
+      "source": "routes.js",
+      "line": 811
+    },
+    {
+      "path": "/slang/config",
+      "method": "POST",
+      "source": "routes-v07.js",
+      "line": 518
+    },
+    {
+      "path": "/slang/edit",
+      "method": "POST",
+      "source": "routes-v07.js",
+      "line": 503
+    },
+    {
+      "path": "/slang/learn",
+      "method": "POST",
+      "source": "routes-v07.js",
+      "line": 494
+    },
+    {
+      "path": "/slang/state",
+      "method": "GET",
+      "source": "routes-v07.js",
+      "line": 489
+    },
+    {
+      "path": "/stickers/backfill",
+      "method": "POST",
+      "source": "routes-v07.js",
+      "line": 317
+    },
+    {
+      "path": "/stickers/config",
+      "method": "POST",
+      "source": "routes-v07.js",
+      "line": 299
+    },
+    {
+      "path": "/stickers/delete",
+      "method": "POST",
+      "source": "routes-v07.js",
+      "line": 369
+    },
+    {
+      "path": "/stickers/file",
+      "method": "GET",
+      "source": "routes-v07.js",
+      "line": 287
+    },
+    {
+      "path": "/stickers/import",
+      "method": "POST",
+      "source": "routes-v07.js",
+      "line": 387
+    },
+    {
+      "path": "/stickers/rename",
+      "method": "POST",
+      "source": "routes-v07.js",
+      "line": 344
+    },
+    {
+      "path": "/stickers/state",
+      "method": "GET",
+      "source": "routes-v07.js",
+      "line": 280
+    },
+    {
+      "path": "/stickers/tags",
+      "method": "POST",
+      "source": "routes-v07.js",
+      "line": 357
+    },
+    {
+      "path": "/storage/archived/delete",
+      "method": "POST",
+      "source": "routes-soul.js",
+      "line": 239
+    },
+    {
+      "path": "/storage/config",
+      "method": "POST",
+      "source": "routes-soul.js",
+      "line": 231
+    },
+    {
+      "path": "/storage/datadir",
+      "method": "POST",
+      "source": "routes-soul.js",
+      "line": 246
+    },
+    {
+      "path": "/storage/delete",
+      "method": "POST",
+      "source": "routes-soul.js",
+      "line": 258
+    },
+    {
+      "path": "/storage/restore",
+      "method": "POST",
+      "source": "routes-soul.js",
+      "line": 257
+    },
+    {
+      "path": "/storage/search",
+      "method": "GET",
+      "source": "routes-soul.js",
+      "line": 259
+    },
+    {
+      "path": "/storage/snapshot",
+      "method": "POST",
+      "source": "routes-soul.js",
+      "line": 256
+    },
+    {
+      "path": "/storage/state",
+      "method": "GET",
+      "source": "routes-soul.js",
+      "line": 230
+    },
+    {
+      "path": "/ui/panel.css",
+      "method": "GET",
+      "source": "routes.js",
+      "line": 206
+    },
+    {
+      "path": "/update/apply",
+      "method": "POST",
+      "source": "routes-update.js",
+      "line": 31
+    },
+    {
+      "path": "/update/check",
+      "method": "POST",
+      "source": "routes-update.js",
+      "line": 38
+    },
+    {
+      "path": "/update/config",
+      "method": "POST",
+      "source": "routes-update.js",
+      "line": 47
+    },
+    {
+      "path": "/update/state",
+      "method": "GET",
+      "source": "routes-update.js",
+      "line": 26
+    },
+    {
+      "path": "/voice/clear-incoming",
+      "method": "POST",
+      "source": "routes-v07.js",
+      "line": 258
+    },
+    {
+      "path": "/voice/config",
+      "method": "POST",
+      "source": "routes-v07.js",
+      "line": 239
+    },
+    {
+      "path": "/voice/state",
+      "method": "GET",
+      "source": "routes-v07.js",
+      "line": 217
+    },
+    {
+      "path": "/voice/test",
+      "method": "POST",
+      "source": "routes-v07.js",
+      "line": 264
+    },
+    {
+      "path": "/web/test",
+      "method": "POST",
+      "source": "routes-v07.js",
+      "line": 199
+    },
+    {
+      "path": "/worldinfo/config",
+      "method": "SEE_SOURCE",
+      "source": "routes-worldinfo.js",
+      "line": 44
+    },
+    {
+      "path": "/worldinfo/delete",
+      "method": "SEE_SOURCE",
+      "source": "routes-worldinfo.js",
+      "line": 40
+    },
+    {
+      "path": "/worldinfo/import",
+      "method": "SEE_SOURCE",
+      "source": "routes-worldinfo.js",
+      "line": 31
+    },
+    {
+      "path": "/worldinfo/state",
+      "method": "GET",
+      "source": "routes-worldinfo.js",
+      "line": 27
+    },
+    {
+      "path": "/worldinfo/test",
+      "method": "SEE_SOURCE",
+      "source": "routes-worldinfo.js",
+      "line": 51
+    },
+    {
+      "path": "/worldinfo/toggle",
+      "method": "SEE_SOURCE",
+      "source": "routes-worldinfo.js",
+      "line": 36
+    }
+  ],
+  "httpPublished": false,
+  "transport": "private service action request; external HTTP belongs to authenticated root",
+  "overrides": {
+    "/storage/datadir": "UNIFIED_PATH_REQUIRED",
+    "/update/*": "UNIFIED_UPDATE_REQUIRED"
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "package": "@wenbin_wb/dsh-bridge",
+  "version": "2.17.11",
+  "repository": "https://github.com/wenbin-wb/dsh-bridge",
+  "license": "MIT",
+  "files": [
+    {
+      "file": "feishu/comment.js",
+      "upstreamSha256": "2c8afc4309ca9aa4b57a195ed017bcd659599d6ac276912a62f720ab4a68ec39",
+      "derivedSha256": "2c8afc4309ca9aa4b57a195ed017bcd659599d6ac276912a62f720ab4a68ec39"
+    },
+    {
+      "file": "feishu/gateway.js",
+      "upstreamSha256": "a166d331862dc83915a93dd6fa6b1589a01268d981aba28ce39ed54a38cc95ad",
+      "derivedSha256": "a166d331862dc83915a93dd6fa6b1589a01268d981aba28ce39ed54a38cc95ad"
+    },
+    {
+      "file": "feishu/lark-bundled.mjs",
+      "upstreamSha256": "a98583ef2f64608ef1ed0885ea497eee1947985ba6c44c2d1d53d514d2c45658",
+      "derivedSha256": "50559c49b33da6cab59b36ef7cf096af0342784ef2d7e15c693ee60df8e264fe"
+    },
+    {
+      "file": "feishu/markdown.js",
+      "upstreamSha256": "f4eaca9b87bc2059879581b8e0b23f35f2e2e26433437c4ad346f390c9523349",
+      "derivedSha256": "f4eaca9b87bc2059879581b8e0b23f35f2e2e26433437c4ad346f390c9523349"
+    },
+    {
+      "file": "feishu/node.js",
+      "upstreamSha256": "b146fcfef03adf2a3e9450e9193d391166cca39b495fc5e3caa0299d9fdce52f",
+      "derivedSha256": "9cd1323d7bb74ee9bdcd101fd37b29e8c3cb62b987dd02bed8ba70d1a9cc68d2"
+    },
+    {
+      "file": "feishu/slash-commands.js",
+      "upstreamSha256": "3c69006fef3d7f7286582837c9a1910003180a9eb8ae3110004677e04abfee42",
+      "derivedSha256": "3c69006fef3d7f7286582837c9a1910003180a9eb8ae3110004677e04abfee42"
+    },
+    {
+      "file": "platform/activity.js",
+      "upstreamSha256": "325748bc56bc50c4fbbd40f4405ff7419b25e50f0696f5cb9fccdf6764703c18",
+      "derivedSha256": "325748bc56bc50c4fbbd40f4405ff7419b25e50f0696f5cb9fccdf6764703c18"
+    },
+    {
+      "file": "platform/ask-user.js",
+      "upstreamSha256": "925bff571781c4a5a609932a02fb58bd20d9710df80d23fa6f197f39e199d4d6",
+      "derivedSha256": "925bff571781c4a5a609932a02fb58bd20d9710df80d23fa6f197f39e199d4d6"
+    },
+    {
+      "file": "platform/changes-digest.js",
+      "upstreamSha256": "61c7b4fb7e2b102492ec8e54ec71f28bc6f7933b933cddd1068f3cab2d2e295a",
+      "derivedSha256": "61c7b4fb7e2b102492ec8e54ec71f28bc6f7933b933cddd1068f3cab2d2e295a"
+    },
+    {
+      "file": "platform/commands.js",
+      "upstreamSha256": "c85afc0be1ec1df16bdd46d55bf4725f60dd4471252e7d82028c504f6282983c",
+      "derivedSha256": "c85afc0be1ec1df16bdd46d55bf4725f60dd4471252e7d82028c504f6282983c"
+    },
+    {
+      "file": "platform/conversation-bridge.js",
+      "upstreamSha256": "ca99948e1254a1367ede7fa3d1649c158d5d023fa0f88d382598e4f7ebad67c2",
+      "derivedSha256": "27a3acc2c66b30cadde8b4528526c702dddc3976386296c5f4405ab64b42d67b"
+    },
+    {
+      "file": "platform/message-split.js",
+      "upstreamSha256": "bf110a906d5fb2a5dc4bd64ed106f44b6a78b979ab9079d6dfa2d526fabd7339",
+      "derivedSha256": "bf110a906d5fb2a5dc4bd64ed106f44b6a78b979ab9079d6dfa2d526fabd7339"
+    },
+    {
+      "file": "platform/model-catalog.js",
+      "upstreamSha256": "4a4148c4d977dbd4b8d4cbfb01d85685053204e2d62e0349446d56e0130d0eac",
+      "derivedSha256": "4a4148c4d977dbd4b8d4cbfb01d85685053204e2d62e0349446d56e0130d0eac"
+    },
+    {
+      "file": "platform/session-catalog.js",
+      "upstreamSha256": "e2cf4fc7b72475314d89ba169490280ec3a1a965d31c8bdc1c5b072745a37798",
+      "derivedSha256": "e2cf4fc7b72475314d89ba169490280ec3a1a965d31c8bdc1c5b072745a37798"
+    },
+    {
+      "file": "platform/session-config.js",
+      "upstreamSha256": "3dcf2b1bb40078bacdab83fd3f0744203fadc912fbd9d49d0d0ad181c7a2161e",
+      "derivedSha256": "3dcf2b1bb40078bacdab83fd3f0744203fadc912fbd9d49d0d0ad181c7a2161e"
+    },
+    {
+      "file": "platform/stream-slices.js",
+      "upstreamSha256": "4f8d451e584cba1e910b13ff7d8c495ccd43d70cc33dce9096eb306bc9687bf7",
+      "derivedSha256": "4f8d451e584cba1e910b13ff7d8c495ccd43d70cc33dce9096eb306bc9687bf7"
+    },
+    {
+      "file": "qq/gateway.js",
+      "upstreamSha256": "c36a49e4f81a4687b70b09ac250209d43f7f85381dd65405da29cfd0016d939b",
+      "derivedSha256": "c36a49e4f81a4687b70b09ac250209d43f7f85381dd65405da29cfd0016d939b"
+    },
+    {
+      "file": "qq/node.js",
+      "upstreamSha256": "f6a32829f6be5b67031f90dba0e807eef645043bdfb62ae3170736a3d5161f70",
+      "derivedSha256": "7239aa1b228242b4c8178a51bca6298cb47af48a089d775e5b5ef1c3ce96dcad"
+    },
+    {
+      "file": "qq/qqbot-bundled.mjs",
+      "upstreamSha256": "d6521883aaf8da6485c6d310d8be036f9703225d16557604119b8b989bab1b9b",
+      "derivedSha256": "d6521883aaf8da6485c6d310d8be036f9703225d16557604119b8b989bab1b9b"
+    },
+    {
+      "file": "security/log-sanitize.js",
+      "upstreamSha256": "d658a0656a451ad0eb0e762318f983a6d40d5174a10f2a151b8b9139a15f08fc",
+      "derivedSha256": "d658a0656a451ad0eb0e762318f983a6d40d5174a10f2a151b8b9139a15f08fc"
+    },
+    {
+      "file": "security/path-validator.js",
+      "upstreamSha256": "0e0eae13e6adc4f35c2ce3e8eaf55793ce634c237952fff569417fa84a4dc910",
+      "derivedSha256": "0e0eae13e6adc4f35c2ce3e8eaf55793ce634c237952fff569417fa84a4dc910"
+    },
+    {
+      "file": "telegram/gateway.js",
+      "upstreamSha256": "69bddcbc96248be21382068f1d7e789b784344b1636d8d7cb62c5b8f51310e34",
+      "derivedSha256": "c533ed2583eecd67f804e4c36ed3e3db84a60c3bc1bc1220f6cadad2d8809b0f"
+    },
+    {
+      "file": "telegram/node.js",
+      "upstreamSha256": "8dfc58d5582218894f93ad91cc4929eeb901e814378c447dcba4ea7c025fbad2",
+      "derivedSha256": "a96b0f006b53cb35a2dbc84cb2325fdc9f19126f9cc772fbcec929ad8a823b8c"
+    },
+    {
+      "file": "wechat/gateway.js",
+      "upstreamSha256": "0e774b67718148825a0f9b7844a2b5aa219edb3f041a27cb900f3f0ee51876d4",
+      "derivedSha256": "dd164ffe152be11268ff9f4eb9f2a98775f1b9b9bfade72f6f9fc7a9ee3e4cd0"
+    },
+    {
+      "file": "wechat/media.js",
+      "upstreamSha256": "f238d1bfba3460ad0dd5fe67f25b573aa8e3807b1802d5d5829ea0b9515e6e06",
+      "derivedSha256": "f238d1bfba3460ad0dd5fe67f25b573aa8e3807b1802d5d5829ea0b9515e6e06"
+    },
+    {
+      "file": "wechat/node.js",
+      "upstreamSha256": "e2d27d67bb2426de2dcc46b1c5abd8674c503d3ddaf900eb3c35e419a9af0f01",
+      "derivedSha256": "14ec0a19e24b50f13bf74f90b5d4fc9cce7cc7b5d51041349daa42a59ad23c18"
+    }
+  ],
+  "excluded": [
+    "original application entry, proxy, tunnel, auth, original Client and registration",
+    "QQ connector optional package (not distributed)"
+  ],
+  "localChanges": [
+    "Independent offline lifecycle/action and credential-record scope",
+    "Captured transport identity before media waits and queued input",
+    "Host services instead of direct DSH storage/profile discovery",
+    "Per-instance one-fish bridge storage and media root",
+    "Removed ambient Telegram credential fallback",
+    "Disabled undistributed QQ connector and Negotiate proxy extension",
+    "Reply opt-in defaults false; allowlists are explicit and first messages never grant automatic access",
+    "Reply/allowlist checks run before media waits; retained ALS actor and audience snapshots",
+    "Callable Cordis disposer wraps the unchanged service factory and preserves status/action/identity seams and direct apply cleanup"
+  ],
+  "derivedSnapshot": {
+    "schemaVersion": 1,
+    "algorithm": "sha256",
+    "files": [
+      {
+        "file": "channels/bridge/feishu/comment.js",
+        "sha256": "2c8afc4309ca9aa4b57a195ed017bcd659599d6ac276912a62f720ab4a68ec39"
+      },
+      {
+        "file": "channels/bridge/feishu/gateway.js",
+        "sha256": "a166d331862dc83915a93dd6fa6b1589a01268d981aba28ce39ed54a38cc95ad"
+      },
+      {
+        "file": "channels/bridge/feishu/lark-bundled.mjs",
+        "sha256": "50559c49b33da6cab59b36ef7cf096af0342784ef2d7e15c693ee60df8e264fe"
+      },
+      {
+        "file": "channels/bridge/feishu/markdown.js",
+        "sha256": "f4eaca9b87bc2059879581b8e0b23f35f2e2e26433437c4ad346f390c9523349"
+      },
+      {
+        "file": "channels/bridge/feishu/node.js",
+        "sha256": "9cd1323d7bb74ee9bdcd101fd37b29e8c3cb62b987dd02bed8ba70d1a9cc68d2"
+      },
+      {
+        "file": "channels/bridge/feishu/slash-commands.js",
+        "sha256": "3c69006fef3d7f7286582837c9a1910003180a9eb8ae3110004677e04abfee42"
+      },
+      {
+        "file": "channels/bridge/identity.js",
+        "sha256": "ba7527a4e4057549b79d7251581325fcd6b2670b0178e6dd233a57b5b7a18b96"
+      },
+      {
+        "file": "channels/bridge/index.js",
+        "sha256": "cde013a93b936e932968095a4d51a5bbd160282d6551df992a7267e2cf7db004"
+      },
+      {
+        "file": "channels/bridge/onebot.js",
+        "sha256": "89fe5c6c9e685b44b3476d0bd07ac8e182d35c270108918b3f3db49aad9c620d"
+      },
+      {
+        "file": "channels/bridge/platform/activity.js",
+        "sha256": "325748bc56bc50c4fbbd40f4405ff7419b25e50f0696f5cb9fccdf6764703c18"
+      },
+      {
+        "file": "channels/bridge/platform/ask-user.js",
+        "sha256": "925bff571781c4a5a609932a02fb58bd20d9710df80d23fa6f197f39e199d4d6"
+      },
+      {
+        "file": "channels/bridge/platform/changes-digest.js",
+        "sha256": "61c7b4fb7e2b102492ec8e54ec71f28bc6f7933b933cddd1068f3cab2d2e295a"
+      },
+      {
+        "file": "channels/bridge/platform/commands.js",
+        "sha256": "c85afc0be1ec1df16bdd46d55bf4725f60dd4471252e7d82028c504f6282983c"
+      },
+      {
+        "file": "channels/bridge/platform/conversation-bridge.js",
+        "sha256": "27a3acc2c66b30cadde8b4528526c702dddc3976386296c5f4405ab64b42d67b"
+      },
+      {
+        "file": "channels/bridge/platform/dsh-storage.js",
+        "sha256": "3eb8bfcccecbb63657d4e05fde6ca3a0cfbf31c70d3d2662434d966bc38b1251"
+      },
+      {
+        "file": "channels/bridge/platform/message-split.js",
+        "sha256": "bf110a906d5fb2a5dc4bd64ed106f44b6a78b979ab9079d6dfa2d526fabd7339"
+      },
+      {
+        "file": "channels/bridge/platform/model-catalog.js",
+        "sha256": "4a4148c4d977dbd4b8d4cbfb01d85685053204e2d62e0349446d56e0130d0eac"
+      },
+      {
+        "file": "channels/bridge/platform/session-catalog.js",
+        "sha256": "e2cf4fc7b72475314d89ba169490280ec3a1a965d31c8bdc1c5b072745a37798"
+      },
+      {
+        "file": "channels/bridge/platform/session-config.js",
+        "sha256": "3dcf2b1bb40078bacdab83fd3f0744203fadc912fbd9d49d0d0ad181c7a2161e"
+      },
+      {
+        "file": "channels/bridge/platform/stream-slices.js",
+        "sha256": "4f8d451e584cba1e910b13ff7d8c495ccd43d70cc33dce9096eb306bc9687bf7"
+      },
+      {
+        "file": "channels/bridge/qq/gateway.js",
+        "sha256": "c36a49e4f81a4687b70b09ac250209d43f7f85381dd65405da29cfd0016d939b"
+      },
+      {
+        "file": "channels/bridge/qq/node.js",
+        "sha256": "7239aa1b228242b4c8178a51bca6298cb47af48a089d775e5b5ef1c3ce96dcad"
+      },
+      {
+        "file": "channels/bridge/qq/qqbot-bundled.mjs",
+        "sha256": "d6521883aaf8da6485c6d310d8be036f9703225d16557604119b8b989bab1b9b"
+      },
+      {
+        "file": "channels/bridge/security/log-sanitize.js",
+        "sha256": "d658a0656a451ad0eb0e762318f983a6d40d5174a10f2a151b8b9139a15f08fc"
+      },
+      {
+        "file": "channels/bridge/security/path-validator.js",
+        "sha256": "0e0eae13e6adc4f35c2ce3e8eaf55793ce634c237952fff569417fa84a4dc910"
+      },
+      {
+        "file": "channels/bridge/telegram/gateway.js",
+        "sha256": "c533ed2583eecd67f804e4c36ed3e3db84a60c3bc1bc1220f6cadad2d8809b0f"
+      },
+      {
+        "file": "channels/bridge/telegram/node.js",
+        "sha256": "a96b0f006b53cb35a2dbc84cb2325fdc9f19126f9cc772fbcec929ad8a823b8c"
+      },
+      {
+        "file": "channels/bridge/wechat/gateway.js",
+        "sha256": "dd164ffe152be11268ff9f4eb9f2a98775f1b9b9bfade72f6f9fc7a9ee3e4cd0"
+      },
+      {
+        "file": "channels/bridge/wechat/media.js",
+        "sha256": "f238d1bfba3460ad0dd5fe67f25b573aa8e3807b1802d5d5829ea0b9515e6e06"
+      },
+      {
+        "file": "channels/bridge/wechat/node.js",
+        "sha256": "14ec0a19e24b50f13bf74f90b5d4fc9cce7cc7b5d51041349daa42a59ad23c18"
+      }
+    ],
+    "evidence": "verification/module-effects-final-audit.json"
+  }
+}

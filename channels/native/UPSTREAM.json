@@ -1,0 +1,87 @@
+{
+  "weixin": {
+    "package": "deepseek-harness-weixin",
+    "version": "0.2.6-dsh.2",
+    "repository": "https://github.com/xl370869-art/DeepSeek-harness-weixin",
+    "license": "MIT",
+    "runtimeChunk": "chunk-KXS44R2N.js",
+    "runtimeChunkSha256": "29d52d43dcce5d880bf9e8d6f97d2a2be2effbb9724c4dcf2ce5e3653cea437e"
+  },
+  "qqbot": {
+    "package": "deepseek-harness-qqbot",
+    "version": "0.1.6-dsh.2",
+    "repository": "https://github.com/xl370869-art/DeepSeek-harness-qqbot",
+    "license": "MIT",
+    "sdk": {
+      "package": "@tencent-connect/qqbot-nodejs",
+      "version": "1.0.5",
+      "license": "MIT",
+      "dependency": "ws@8.23.0"
+    }
+  },
+  "terminalQr": {
+    "package": "qrcode-terminal",
+    "version": "0.12.0",
+    "license": "Apache-2.0"
+  },
+  "derived": [
+    {
+      "source": "dsh-shared-mind/integration/weixin-host.js",
+      "sha256": "6a1f6dcca9f9b4c49b3cf1d1914345033c8546ab51304aa2775a6f656fc132ff",
+      "target": "channels/native/weixin.js",
+      "staticImports": 7,
+      "derivedSha256": "ee9681c32936f85719f2354607bfed8106a0a1ce56ddb3cb91a3ffda95f9fa58"
+    },
+    {
+      "source": "dsh-shared-mind/integration/qqbot-host.js",
+      "sha256": "b963dee58986e50adf49214f29f4fa542de32ff1d63642e5458e8241dbc7746c",
+      "target": "channels/native/qqbot.js",
+      "staticImports": 7,
+      "derivedSha256": "33cdf0e13462a032db95f29953648a77d39d1a0bfbc1eeefaa646f1359fd507b"
+    }
+  ],
+  "notes": [
+    "The source modules are built in; no installed DSH transport package is resolved or loaded.",
+    "QQ round ownership, cancellation and command ALS guards are retained in qq-turn-runtime.js.",
+    "Standalone CLI helpers are not mounted; the One Fish native service owns new UI actions.",
+    "oneFishNative also provides oneFishWeixin and oneFishQqbot status/action service views.",
+    "Connection success requires actual connected state; cancelled late failures remain offline.",
+    "Authenticated UI login poll renders qr PNG data URLs with project qrcode and retains qrUrl, rechecking cancellation and QR rotation.",
+    "Callable Cordis disposer plus status/action/dispose preserves direct apply and both per-channel views; no default transport starts"
+  ],
+  "derivedSnapshot": {
+    "schemaVersion": 1,
+    "algorithm": "sha256",
+    "files": [
+      {
+        "file": "channels/native/controller.js",
+        "sha256": "422560d1377ea39227d8cdd938d515a8e59285d205769b9828da33d987f7cfd1"
+      },
+      {
+        "file": "channels/native/index.js",
+        "sha256": "c5b09d3e90283aab32ab6712017370a9f48f476a8889778fdc93bea952de6083"
+      },
+      {
+        "file": "channels/native/privacy.js",
+        "sha256": "11cd3cb9ad5de51a6f8279044c790600f71e81b991dee276a1caef96ef6a97f4"
+      },
+      {
+        "file": "channels/native/qq-turn-runtime.js",
+        "sha256": "4780fbed3fcba94fa4e0710ab3272e45bc29c83962a929a103201ec9fa6cc57e"
+      },
+      {
+        "file": "channels/native/qqbot.js",
+        "sha256": "33cdf0e13462a032db95f29953648a77d39d1a0bfbc1eeefaa646f1359fd507b"
+      },
+      {
+        "file": "channels/native/weixin-runtime.js",
+        "sha256": "19465cd08029ab6e09d9121ea8fd811497c157374e18efc98fe6cf5be426d82c"
+      },
+      {
+        "file": "channels/native/weixin.js",
+        "sha256": "ee9681c32936f85719f2354607bfed8106a0a1ce56ddb3cb91a3ffda95f9fa58"
+      }
+    ],
+    "evidence": "verification/module-effects-final-audit.json"
+  }
+}

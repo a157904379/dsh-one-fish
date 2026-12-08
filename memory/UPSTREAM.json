@@ -1,0 +1,133 @@
+{
+  "source": "dsh-shared-mind",
+  "version": "1.1.0",
+  "license": null,
+  "licenseNote": "The project-local 1.1.0 memory source manifest has no license field; channel upstream licenses are retained separately.",
+  "files": [
+    {
+      "source": "core.js",
+      "target": "memory/core.js",
+      "sourceSha256": "58b879acb4d29f17da88a5d95d972f7e518e08ed49941c021757647c262d27cf",
+      "unchanged": false,
+      "derivedSha256": "2cca0e7cb8fa5acdd00b2807e5f1eca5f60f3f2905626d3b672025e3ff55d1cb"
+    },
+    {
+      "source": "channels.js",
+      "target": "memory/channels.js",
+      "sourceSha256": "a39758a99e0b08f17ec0a5026ff6f8c4f27e3f6cb3e7e19adfd4f238f6887040",
+      "unchanged": false,
+      "derivedSha256": "35f3061a9bce9d73797e0aaedf4ffef220e4360a4f80d32ae46b9589a4a16174"
+    },
+    {
+      "source": "expressions.js",
+      "target": "memory/expressions.js",
+      "sourceSha256": "426caa569207f39ea3046685e5b5711b78db590d03f06a1b2ec59f22236f6e5b",
+      "unchanged": true,
+      "derivedSha256": "426caa569207f39ea3046685e5b5711b78db590d03f06a1b2ec59f22236f6e5b"
+    },
+    {
+      "source": "host.js",
+      "target": "memory/host.js",
+      "sourceSha256": "df350a98ba0492ae70f1d798ceda1568afd0a059ce3b145d78f7cce1b338de17",
+      "unchanged": false,
+      "derivedSha256": "904a2f1c58560611f039c58d87f5858b27b50970118a275ba01718ae51ba8aff"
+    },
+    {
+      "source": "identities.js",
+      "target": "memory/identities.js",
+      "sourceSha256": "34ae780bf053f7d716c8fdf50153afd69ca348a85806208b8ccdd30f26391e6d",
+      "unchanged": true,
+      "derivedSha256": "34ae780bf053f7d716c8fdf50153afd69ca348a85806208b8ccdd30f26391e6d"
+    },
+    {
+      "source": "index.js",
+      "target": "memory/index.js",
+      "sourceSha256": "a2cfcf95d42026660e11100b8376a56e8d6e30cf11b2ed5d5ce17e782b576c48",
+      "unchanged": false,
+      "derivedSha256": "dbbadeffe479813e826b13642860dc2136d1664e48b45222a684d8a821b07a65"
+    },
+    {
+      "source": "sources.js",
+      "target": "memory/sources.js",
+      "sourceSha256": "f55f6ebe2b13966971c02922c28e4b94eb3e42c36a98c1306888e9590e223d9c",
+      "unchanged": false,
+      "derivedSha256": "e435433da50d30d45f7114c44f0793fdb51be9b3a9389d1d75b176364425b1d2"
+    },
+    {
+      "source": "style-sources.js",
+      "target": "memory/style-sources.js",
+      "sourceSha256": "ca098c41d0d96fb8ebe07350d7d7473df65a8adf8662b23d99a9020fa09e9f02",
+      "unchanged": false,
+      "derivedSha256": "395658c774a135e517ec0791822ea512aa7382c07b4ee8ddb0ca50b208d8c2ab"
+    },
+    {
+      "source": "version.js",
+      "target": "memory/version.js",
+      "sourceSha256": "702e848246ed7990939079f6209dbd610c210812ebf63d3abc4bbc65d2e8cc93",
+      "unchanged": false,
+      "derivedSha256": "89bfd932fecd420b9b11dc60f596874d827cbcd7fd89837908df8dc2f7b4602d"
+    }
+  ],
+  "localChanges": [
+    "Independent One Fish home and social/tieba/shared source paths; no ambient legacy or Prime import",
+    "oneFishMind status/action service plus sharedMind compatibility seam",
+    "Learning opt-in by default; local bounded sync and explicit force refresh",
+    "New native session namespace identity fallback; current-turn metadata and prior privacy fixes retained",
+    "Root-owned UI/HTTP management instead of legacy route and plugin discovery writes",
+    "Boolean-only authorizeManagement uses the current operator scope and fails closed without scope",
+    "No default background timer; persisted learning opt-in starts and stops one owned interval",
+    "Callable Cordis 4.1.0 disposer result preserves all service methods; arrow apply enters the Effect path and direct apply retains scope-owned cleanup",
+    "Exact built-in Tieba round source yields public self scope and query context only; runner prompts remain outside human chat observations"
+  ],
+  "derivedSnapshot": {
+    "schemaVersion": 1,
+    "algorithm": "sha256",
+    "files": [
+      {
+        "file": "memory/channels.js",
+        "sha256": "35f3061a9bce9d73797e0aaedf4ffef220e4360a4f80d32ae46b9589a4a16174"
+      },
+      {
+        "file": "memory/control.js",
+        "sha256": "714fcb1c77c57b800b0133853e41d0e4f0c4eff8d1c31da1369c4bb51ef37a8d"
+      },
+      {
+        "file": "memory/core.js",
+        "sha256": "2cca0e7cb8fa5acdd00b2807e5f1eca5f60f3f2905626d3b672025e3ff55d1cb"
+      },
+      {
+        "file": "memory/expressions.js",
+        "sha256": "426caa569207f39ea3046685e5b5711b78db590d03f06a1b2ec59f22236f6e5b"
+      },
+      {
+        "file": "memory/host.js",
+        "sha256": "904a2f1c58560611f039c58d87f5858b27b50970118a275ba01718ae51ba8aff"
+      },
+      {
+        "file": "memory/identities.js",
+        "sha256": "34ae780bf053f7d716c8fdf50153afd69ca348a85806208b8ccdd30f26391e6d"
+      },
+      {
+        "file": "memory/index.js",
+        "sha256": "dbbadeffe479813e826b13642860dc2136d1664e48b45222a684d8a821b07a65"
+      },
+      {
+        "file": "memory/paths.js",
+        "sha256": "6c5963f863e4a51ebdb57a59dd3ac7b97647eff58a730b9fe549ed6733295273"
+      },
+      {
+        "file": "memory/sources.js",
+        "sha256": "e435433da50d30d45f7114c44f0793fdb51be9b3a9389d1d75b176364425b1d2"
+      },
+      {
+        "file": "memory/style-sources.js",
+        "sha256": "395658c774a135e517ec0791822ea512aa7382c07b4ee8ddb0ca50b208d8c2ab"
+      },
+      {
+        "file": "memory/version.js",
+        "sha256": "89bfd932fecd420b9b11dc60f596874d827cbcd7fd89837908df8dc2f7b4602d"
+      }
+    ],
+    "evidence": "verification/module-effects-final-audit.json"
+  }
+}

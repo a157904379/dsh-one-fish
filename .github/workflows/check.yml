@@ -1,0 +1,24 @@
+name: Check independent bundle
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10.34.5
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile --ignore-scripts
+      - run: node client/build.mjs
+      - run: pnpm test
+      - run: pnpm run verify:independence
+      - run: pnpm run pack:release
+      - run: node scripts/verify-clean.mjs --archive verification/local-dsh-one-fish-2.0.0.tgz

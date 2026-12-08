@@ -1,0 +1,119 @@
+{
+  "upstream": "https://github.com/Nekomeow114/dsh-tieba-dive",
+  "version": "1.34.0",
+  "license": "MIT",
+  "files": [
+    {
+      "source": "lib/config.mjs",
+      "sha256": "fa48c89a05bd42639e86e86d7cf6daaee79dc69a0ddd428ca13f00585cb344db"
+    },
+    {
+      "source": "lib/cooldown.mjs",
+      "sha256": "acbd652edf87ad48c2ee05c008ff0204cb70aecdde46db4be0b17a308e0c0ea0"
+    },
+    {
+      "source": "lib/diary.mjs",
+      "sha256": "01e8664e190312be0ff81c8b5fb7c66d7207e50f68386740873eafa620e4394b"
+    },
+    {
+      "source": "lib/evolution.mjs",
+      "sha256": "188edb037d953b2c74756a405ee642282205649d54d2b6eddded09bd8bfe590b"
+    },
+    {
+      "source": "lib/evolve.mjs",
+      "sha256": "6e1f974b401e12ffe8dddd9890443ea8f2d3b53116c990e84314a3256f7fde7c"
+    },
+    {
+      "source": "lib/guard.mjs",
+      "sha256": "510a865f1c422459dfa644db5d9762715e4643939522f8f1fa91ab2c13486e9c"
+    },
+    {
+      "source": "lib/images.mjs",
+      "sha256": "a486442a1aee61d94f630e6100d65d6715248553661e5700cdd8b0b4a996b7c1"
+    },
+    {
+      "source": "lib/integrations.mjs",
+      "sha256": "062e385171cf7323309d3c6c39d760b3203f9dcb4ca4792b1220f817e340de52"
+    },
+    {
+      "source": "lib/origin.mjs",
+      "sha256": "03df88778251c5691d72a6276cbbbd7dee0646226704de285a356617c58f9adc"
+    },
+    {
+      "source": "lib/peak.mjs",
+      "sha256": "9a6ae39b14e875b13eaff2302c42525204a411b66362e228852ebe7a4116c9a7"
+    },
+    {
+      "source": "lib/persona-export.mjs",
+      "sha256": "999500da3672e3951a482415250afbe9d8d6454a62a8af3815d8081073cdd1cf"
+    },
+    {
+      "source": "lib/persona.mjs",
+      "sha256": "3e2895df920e716356c8e332aba22125a41847c1a3d7ba20ea618b608ad2bc5e"
+    },
+    {
+      "source": "lib/reports.mjs",
+      "sha256": "5d9f32a65ecb2f0ff4d8f8cb7097bf83bad43b80ecd29c03f459820cb03fdeba"
+    },
+    {
+      "source": "lib/round-state.mjs",
+      "sha256": "dd6f78f09a48a62bbeb683e63df64e78351ec635be0cd72b8e7f54df7081d9d5"
+    },
+    {
+      "source": "lib/runner.mjs",
+      "sha256": "fe9cc6aecb9d440ff858aeda1056b6a17e96dd88692f1946e41cd5f65bbcfe4c"
+    },
+    {
+      "source": "lib/schedule.mjs",
+      "sha256": "bfdbd8999eac2b71b6d43f4e090b1b396c0d6082db2804218f8280f7f8877797"
+    },
+    {
+      "source": "lib/state.mjs",
+      "sha256": "1c025d5bde94f67481839e370da6c1c11cdac2f84b05ff7b623733305a6c2ed5"
+    },
+    {
+      "source": "lib/style.mjs",
+      "sha256": "fbdb2c650f7da4837d95b46f94eea869de1440ea5a02b58b499027eaa59fbf0a"
+    },
+    {
+      "source": "lib/stylelib.mjs",
+      "sha256": "256dcfa011c810239d8d91e787f72d913662d6a309b99a3fdc32ba2d2e0c93d7"
+    },
+    {
+      "source": "lib/tieba.js",
+      "sha256": "fe26171303fc78fb429af91d08acad7fd41d55216fd84b677947f2583ba2f039"
+    },
+    {
+      "source": "lib/time.mjs",
+      "sha256": "2e0fbf05068373afbb34d79c581cfb6a45bba706dcc51be1610bdd71ac648c6c"
+    },
+    {
+      "source": "lib/timeline.mjs",
+      "sha256": "3a91f102bffb0b1805d31105e3aa4647e8bc9fe72cf399864782769e469ab27b"
+    },
+    {
+      "source": "lib/tone.mjs",
+      "sha256": "017bda40c1918705fd3db0c51b94be477327d18de7e0bf71bf7a4689bad50ad0"
+    },
+    {
+      "source": "lib/toolkit.mjs",
+      "sha256": "026fee32d94dc38001eb8473f430dc5c55408c3fa0b3a9360f18cf29fa4e938c"
+    },
+    {
+      "source": "index.js",
+      "sha256": "787c369e0a6c403abdb1c81d93fb22f9b6fc9b3168d2f8d5590c24f1e55ad782"
+    },
+    {
+      "source": "prompts/duty.md",
+      "sha256": "a91b7e668d1f21a2b7da3b4d0a34012dcf6d2dc846f26c27adf709442d944de7"
+    }
+  ],
+  "excluded": [
+    "package.json",
+    "cordis.patch.yml",
+    "client.js",
+    "mcp-server.mjs",
+    "scripts/check-profiles.mjs"
+  ],
+  "notes": "Host/library/resource closure; standalone MCP and profile-scanning CLI are replaced by unified service diagnostics."
+}
